@@ -14,7 +14,7 @@ permissions:
 
 env:
   # the speedR that wrote these results (layout, schema)
-  SPEEDR_REF: impls
+  SPEEDR_REF: fir
 
 jobs:
   check:
