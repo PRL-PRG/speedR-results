@@ -1,0 +1,129 @@
+{
+ "schema_version": 1,
+ "run_id": "20261204T203122Z-ae8891",
+ "methodology": "0.5",
+ "machine": "kabylake",
+ "impl": "fir",
+ "version": "18c1b5d43672",
+ "kind": "commit",
+ "svn_rev": null,
+ "config": "default",
+ "build": {
+  "id": "fe06cf243c2cbedf",
+  "source": "",
+  "flags": {
+   "package": "clusterGeneration_1.3.8.tar.gz",
+   "configure": "impls/fir/build.sh",
+   "CC": "gcc -fpermissive -std=gnu23",
+   "CXX": "g++",
+   "FC": "gfortran -fallow-argument-mismatch",
+   "F77": "gfortran -fallow-argument-mismatch",
+   "r_cv_have_curl722": "yes",
+   "r_cv_have_curl728": "yes"
+  },
+  "toolchain": "sha256:3ad66677130a7c13bebb769ab0a8810570722550bd25ee69c71a123d6c777110",
+  "source_date": "2026-11-16"
+ },
+ "suite": {
+  "repo": "https://github.com/PRL-PRG/r-benchmarks",
+  "commit": "cf04f706a745b0e8679628aacb6b4df8e3345650",
+  "bench_commit": "139ab198a8b663aeef09531fa29f906053a86173",
+  "speedr_commit": "c81a0330a6d226be7cf856e3cd525a4dde699856",
+  "benchmarks": 117
+ },
+ "run_design": {
+  "runs": 4,
+  "iterations": 5,
+  "warmups": 1,
+  "cpuset": "3",
+  "aslr": false,
+  "layouts": [
+   0,
+   1000,
+   2100,
+   3300
+  ]
+ },
+ "host": {
+  "node": "prl-prg-bench2-ubuntu",
+  "kernel": "7.0.0-43-generic",
+  "cmdline": "BOOT_IMAGE=/boot/vmlinuz-7.0.0-43-generic root=UUID=f0cf8538-9e4e-4687-8716-b43d70edb1db ro consoleblank=3600 isolcpus=domain,managed_irq,3 nohz_full=3 rcu_nocbs=3 irqaffinity=0-2 panic=10 nokaslr",
+  "os_release": "Ubuntu 26.04.1 LTS",
+  "boot_id": "dc334c00-e5f1-4d80-b7a8-e9ccc810984c",
+  "uptime_s": 9479.35,
+  "slurm_job": "159",
+  "fingerprint": {
+   "timestamp": "2026-12-04T20:37:53+00:00",
+   "hostname": "2acb889e13b4",
+   "system": "Linux",
+   "release": "7.0.0-43-generic",
+   "machine": "x86_64",
+   "python_version": "3.14.4",
+   "load_avg": [
+    1.2412109375,
+    1.392578125,
+    1.1923828125
+   ],
+   "niceness": 0,
+   "logical_cpus": 4,
+   "cpu_model": "Intel(R) Core(TM) i7-7700K CPU @ 4.20GHz",
+   "physical_cpus": 4,
+   "governors": [
+    "performance"
+   ],
+   "turbo_enabled": false,
+   "aslr": 0,
+   "transparent_hugepage": "never",
+   "smt_enabled": false,
+   "swappiness": 60,
+   "swap_in_use": false,
+   "perf_event_paranoid": 1
+  },
+  "probe": {
+   "node": "prl-prg-bench2-ubuntu",
+   "status": "ok",
+   "deviation": 0.0165,
+   "values": {
+    "stream_ms": 13.09,
+    "dram_ns": 79.811,
+    "alu_ns": 1.6497,
+    "l2_ns": 2.0887
+   },
+   "reference": {
+    "stream_ms": 13.31,
+    "dram_ns": 79.82,
+    "alu_ns": 1.6497,
+    "l2_ns": 2.0887
+   }
+  }
+ },
+ "started": "2026-12-04T20:31:22Z",
+ "finished": "2026-12-05T10:20:13Z",
+ "passes": [
+  "timing"
+ ],
+ "base_gnur_version": "4.5.2",
+ "commit": {
+  "repo": "https://github.com/PRL-PRG/r-compile-server",
+  "ref": "18c1b5d43",
+  "sha": "18c1b5d43672ff65076501ad3368738cff3e8307",
+  "date": "2026-11-16T10:13:43+01:00"
+ },
+ "sentinel": {
+  "version": "4.5.2",
+  "times_ms": {
+   "R-benchmark-25/Programmation/att3_1": 880.092,
+   "shootout/nbody/nbody": 725.54,
+   "areWeFast/bounce": 976.167,
+   "mathkernel/DoubleVecAdd-T1": 1134.471
+  },
+  "reference_ms": {
+   "areWeFast/bounce": 979.2,
+   "shootout/nbody/nbody": 723.0,
+   "mathkernel/DoubleVecAdd-T1": 1134.1,
+   "R-benchmark-25/Programmation/att3_1": 881.4
+  },
+  "deviation": -0.00019,
+  "status": "ok"
+ }
+}
