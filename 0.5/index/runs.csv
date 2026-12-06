@@ -1,5 +1,6 @@
 run,methodology,machine,impl,version,kind,config,date,svn_rev,suspect,sentinel_drift,n_ok,n_total,node,started,sentinel_status,probe_status,thermal_suspect,base,commit,ref
 20261204T203122Z-ae8891,0.5,kabylake,fir,18c1b5d43672,commit,default,2026-11-16,,FALSE,-0.00019,88,117,prl-prg-bench2-ubuntu,2026-12-04T20:31:22Z,ok,ok,0,4.5.2,18c1b5d43672ff65076501ad3368738cff3e8307,18c1b5d43
+20261206T065958Z-29e86f,0.5,kabylake,fir,84b2c016bcf3,commit,default,2026-11-14,,FALSE,-0.00348,88,117,prl-prg-bench2-ubuntu,2026-12-06T06:59:58Z,ok,ok,0,4.5.2,84b2c016bcf3343ce178689e152b8c23a3249b74,84b2c016b
 20261205T144332Z-509eb1,0.5,kabylake,fir,f3a970b398cd,commit,default,2026-12-04,,FALSE,-0.0016,96,117,prl-prg-bench2-ubuntu,2026-12-05T14:43:32Z,ok,ok,0,4.5.2,f3a970b398cd9f5318ec130f8f3fa6a18bb444be,f3a970b39
 20261124T033348Z-f05ec1,0.5,kabylake,gnur,3.0.2,release,default,2013-09-25,,FALSE,-0.0026,117,117,prl-prg-bench4-ubuntu,2026-11-24T03:33:48Z,ok,ok,0,,,
 20261124T161207Z-8b47f6,0.5,kabylake,gnur,3.2.3,release,default,2015-12-10,,FALSE,-0.00231,117,117,prl-prg-bench4-ubuntu,2026-11-24T16:12:07Z,ok,ok,0,,,
