@@ -1,0 +1,469 @@
+benchmark,process,time_ms,gc_ms,max_rss_mb,cpu_temp_max,cpu_throttle,suspect,failure
+shootout/nbody/nbody_2,1,,,129.3,61.0,,FALSE,exit code 1
+mathkernel/IntVecAdd-T2,1,945.915,30.0,394.0,57.0,,FALSE,
+mathkernel/IntNAVecAdd-T1,1,,,300.3,61.0,,FALSE,exit code 1
+areWeFast/mandelbrot,1,5724.976000000001,334.5,277.9,62.0,,FALSE,
+R-benchmark-25/Matrix_calculation/att1_3,1,11513.123,0.0,308.1,59.0,,FALSE,
+SpeedTest/prg/matexp/matexp_large,1,,,182.4,66.0,,FALSE,exit code 1
+SpeedTest/prg/near/near_small,1,,,181.8,61.0,,FALSE,exit code 1
+SpeedTest/prg/hmc/hmc1,1,,,130.0,62.0,,FALSE,exit code 1
+shootout/mandelbrot/mandelbrot_naive_ascii,1,8141.989,119.0,137.9,62.0,,FALSE,
+shootout/fasta/fasta_2,1,,,133.1,61.0,,FALSE,exit code 1
+SpeedTest/prg/matmult/matmult_sumprd,1,,,183.4,61.0,,FALSE,exit code 1
+shootout/fastaredux/fastaredux,1,,,135.4,61.0,,FALSE,exit code 1
+areWeFast/storage,1,,,238.3,62.0,,FALSE,exit code 1
+shootout/knucleotide/knucleotide_brute,1,,,137.8,57.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_calculation/att1_1,1,750.1925,35.0,462.5,60.0,,FALSE,
+R-benchmark-25/Programmation/att3_4,1,,,151.8,61.0,,FALSE,exit code 1
+riposte/filter1d,1,,,622.0,59.0,,FALSE,exit code 1
+areWeFast/bounce_nonames_simple,1,,,141.9,64.0,,FALSE,exit code 1
+shootout/nbody/nbody_3,1,,,129.3,60.0,,FALSE,exit code 1
+SpeedTest/prg/text/text_look,1,6819.7925,461.0,227.0,63.0,,FALSE,
+shootout/nbody/nbody_naive_2,1,,,130.6,64.0,,FALSE,exit code 1
+SpeedTest/prg/lm-nn,1,,,129.3,64.0,,FALSE,exit code 1
+SpeedTest/prg/near/near_large,1,,,539.8,64.0,,FALSE,exit code 1
+shootout/knucleotide/knucleotide,1,,,151.7,61.0,,FALSE,exit code 1
+SpeedTest/prg/hmc/hmc2,1,,,135.0,61.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_functions/att2_5,1,,,264.3,64.0,,FALSE,exit code 1
+RealThing/flexclust,1,,,225.0,58.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_functions/att2_4,1,,,342.7,61.0,,FALSE,exit code 1
+shootout/fasta/fasta_3,1,,,132.4,63.0,,FALSE,exit code 1
+mathkernel/DoubleNAVecAdd-T2,1,1005.037,129.5,584.8,57.0,,FALSE,
+mathkernel/DoubleNAVecAdd-T1,1,,,431.1,63.0,,FALSE,exit code 1
+shootout/fasta/fasta_naive,1,,,133.7,63.0,,FALSE,exit code 1
+RealThing/volcano,1,,,127.8,64.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_alt,1,2732.1935,34.0,2216.7,63.0,,FALSE,
+SpeedTest/prg/gcd,1,,,130.8,63.0,,FALSE,exit code 1
+riposte/histogram,1,1403.705,0.0,1269.2,63.0,,FALSE,
+shootout/binarytrees/binarytrees_naive,1,,,131.4,63.0,,FALSE,exit code 1
+mathkernel/IntNAVecAdd-T2,1,961.406,28.0,394.0,61.0,,FALSE,
+shootout/knucleotide/knucleotide_brute_3,1,,,186.0,62.0,,FALSE,exit code 1
+riposte/lr,1,,,194.7,57.0,,FALSE,exit code 1
+SpeedTest/prg/sieve/sieve1,1,,,165.9,65.0,,FALSE,exit code 1
+SpeedTest/prg/kernel-PCA,1,,,134.5,60.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_calculation/att1_5,1,,,299.0,59.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_functions/att2_3,1,2688.3509999999997,0.0,272.6,64.0,,FALSE,
+riposte/pca-blocked,1,,,287.5,60.0,,FALSE,exit code 1
+shootout/fastaredux/fastaredux_naive,1,,,134.1,62.0,,FALSE,exit code 1
+misc/2DRandomWalk/rw2d3,1,,,486.1,59.0,,FALSE,exit code 1
+RealThing/flexclust_no_s4,1,,,218.2,60.0,,FALSE,exit code 1
+R-benchmark-25/Programmation/att3_1,1,0.0475,0.0,285.0,63.0,,FALSE,
+SpeedTest/prg/text/text_replace,1,,,152.2,57.0,,FALSE,exit code 1
+SpeedTest/prg/sieve/sieve2,1,,,188.4,63.0,,FALSE,exit code 1
+riposte/smv_builtin,1,,,812.4,61.0,,FALSE,exit code 1
+shootout/fasta/fasta_naive_2,1,,,130.5,64.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_alt_3,1,,,134.2,60.0,,FALSE,exit code 1
+SpeedTest/prg/data,1,,,184.4,62.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_calculation/att1_4,1,1232.6595,4.0,340.6,57.0,,FALSE,
+mathkernel/MMM-T3,1,2554.2565,0.0,187.2,61.0,,FALSE,
+shootout/mandelbrot/mandelbrot_ascii,1,1431.257,83.5,421.6,62.0,,FALSE,
+riposte/sample_builtin,1,,,431.2,59.0,,FALSE,exit code 1
+areWeFast/bounce_nonames,1,,,142.0,61.0,,FALSE,exit code 1
+shootout/regexdna/regexdna,1,,,212.3,61.0,,FALSE,exit code 1
+R-benchmark-25/Programmation/att3_3,1,,,281.5,60.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_math,1,2984.3115,23.0,236.3,63.0,,FALSE,
+SpeedTest/prg/mlp,1,,,182.2,62.0,,FALSE,exit code 1
+shootout/reversecomplement/reversecomplement,1,,,136.3,62.0,,FALSE,exit code 1
+RealThing/convolution_v,1,,,309.0,60.0,,FALSE,exit code 1
+SpeedTest/prg/cholesky,1,,,452.0,61.0,,FALSE,exit code 1
+shootout/mandelbrot/mandelbrot_noout_naive,1,,,1800.0,63.0,,FALSE,exit code 1
+shootout/binarytrees/binarytrees,1,,,131.5,63.0,,FALSE,exit code 1
+mathkernel/IntVecAdd-T1,1,,,354.9,63.0,,FALSE,exit code 1
+shootout/fannkuch/fannkuchredux_naive,1,,,133.4,63.0,,FALSE,exit code 1
+SpeedTest/prg/em,1,,,128.8,63.0,,FALSE,exit code 1
+shootout/fasta/fasta,1,,,135.5,62.0,,FALSE,exit code 1
+riposte/example,1,,,1346.2,61.0,,FALSE,exit code 1
+R-benchmark-25/Programmation/att3_5,1,,,180.8,61.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_calculation/att1_2,1,512.644,26.5,701.0,61.0,,FALSE,
+riposte/pca,1,,,212.5,61.0,,FALSE,exit code 1
+SpeedTest/prg/heat,1,,,161.0,63.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_alt_2,1,1529.942,250.0,287.4,64.0,,FALSE,
+misc/2DRandomWalk/rw2d1,1,,,135.1,62.0,,FALSE,exit code 1
+riposte/cleaning,1,,,1041.7,60.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_naive,1,,,128.9,63.0,,FALSE,exit code 1
+shootout/mandelbrot/mandelbrot_noout,1,4195.1465,182.5,663.4,62.0,,FALSE,
+R-benchmark-25/Matrix_functions/att2_1,1,824.908,5.0,253.2,61.0,,FALSE,
+R-benchmark-25/Programmation/att3_2,1,543.717,35.5,435.8,60.0,,FALSE,
+SpeedTest/prg/Qlearn,1,,,131.5,60.0,,FALSE,exit code 1
+riposte/raysphere,1,,,1308.4,60.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_functions/att2_2,1,1200.645,0.0,144.9,63.0,,FALSE,
+SpeedTest/prg/matexp/matexp_small,1,,,147.6,64.0,,FALSE,exit code 1
+shootout/nbody/nbody,1,,,129.4,64.0,,FALSE,exit code 1
+shootout/reversecomplement/reversecomplement_naive,1,,,129.0,64.0,,FALSE,exit code 1
+riposte/kmeans,1,,,270.7,61.0,,FALSE,exit code 1
+shootout/pidigits/pidigits,1,,,133.4,64.0,,FALSE,exit code 1
+shootout/knucleotide/knucleotide_brute_2,1,,,143.5,60.0,,FALSE,exit code 1
+SpeedTest/prg/matmult/matmult_triplp,1,,,139.1,63.0,,FALSE,exit code 1
+mathkernel/DoubleVecAdd-T1,1,,,431.2,64.0,,FALSE,exit code 1
+riposte/mandelbrot,1,6356.951999999999,716.5,655.2,62.0,,FALSE,
+SpeedTest/prg/primes,1,,,127.4,64.0,,FALSE,exit code 1
+misc/2DRandomWalk/rw2d2,1,536.2239999999999,34.0,450.1,63.0,,FALSE,
+shootout/reversecomplement/reversecomplement_2,1,,,138.5,64.0,,FALSE,exit code 1
+RealThing/convolution,1,,,127.4,63.0,,FALSE,exit code 1
+riposte/black_scholes,1,1022.4110000000001,124.0,183.8,63.0,,FALSE,
+shootout/nbody/nbody_naive,1,,,127.5,63.0,,FALSE,exit code 1
+SpeedTest/prg/cv-basisfun,1,,,147.9,60.0,,FALSE,exit code 1
+shootout/fannkuch/fannkuchredux,1,,,130.6,61.0,,FALSE,exit code 1
+riposte/lr_test,1,,,314.4,58.0,,FALSE,exit code 1
+riposte/sample,1,,,1421.3,62.0,,FALSE,exit code 1
+shootout/binarytrees/binarytrees_2,1,,,131.0,64.0,,FALSE,exit code 1
+SpeedTest/prg/gp,1,,,211.9,65.0,,FALSE,exit code 1
+mathkernel/DoubleVecAdd-T2,1,989.7674999999999,123.0,584.9,59.0,,FALSE,
+mathkernel/MMM-T2,1,,,174.4,60.0,,FALSE,exit code 1
+riposte/smv,1,,,1102.3,62.0,,FALSE,exit code 1
+SpeedTest/prg/matexp/matexp_medium,1,,,176.5,67.0,,FALSE,exit code 1
+areWeFast/bounce,1,,,135.1,63.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_alt_4,1,,,140.1,61.0,,FALSE,exit code 1
+RealThing/convolution_slow,1,,,127.5,63.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm,1,,,128.9,64.0,,FALSE,exit code 1
+shootout/nbody/nbody_2,2,,,129.0,64.0,,FALSE,exit code 1
+mathkernel/IntVecAdd-T2,2,943.2155,28.5,393.7,61.0,,FALSE,
+mathkernel/IntNAVecAdd-T1,2,,,299.9,62.0,,FALSE,exit code 1
+areWeFast/mandelbrot,2,5768.321,333.0,277.4,63.0,,FALSE,
+R-benchmark-25/Matrix_calculation/att1_3,2,11507.401999999998,0.0,307.8,59.0,,FALSE,
+SpeedTest/prg/matexp/matexp_large,2,,,182.0,66.0,,FALSE,exit code 1
+SpeedTest/prg/near/near_small,2,,,181.4,61.0,,FALSE,exit code 1
+SpeedTest/prg/hmc/hmc1,2,,,129.6,62.0,,FALSE,exit code 1
+shootout/mandelbrot/mandelbrot_naive_ascii,2,8352.448499999999,116.0,137.6,64.0,,FALSE,
+shootout/fasta/fasta_2,2,,,132.7,62.0,,FALSE,exit code 1
+SpeedTest/prg/matmult/matmult_sumprd,2,,,183.0,60.0,,FALSE,exit code 1
+shootout/fastaredux/fastaredux,2,,,135.1,64.0,,FALSE,exit code 1
+areWeFast/storage,2,,,237.7,61.0,,FALSE,exit code 1
+shootout/knucleotide/knucleotide_brute,2,,,137.5,61.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_calculation/att1_1,2,748.9745,34.5,462.2,60.0,,FALSE,
+R-benchmark-25/Programmation/att3_4,2,,,151.5,61.0,,FALSE,exit code 1
+riposte/filter1d,2,,,621.6,61.0,,FALSE,exit code 1
+areWeFast/bounce_nonames_simple,2,,,141.5,63.0,,FALSE,exit code 1
+shootout/nbody/nbody_3,2,,,129.0,63.0,,FALSE,exit code 1
+SpeedTest/prg/text/text_look,2,6975.472,471.5,225.0,63.0,,FALSE,
+shootout/nbody/nbody_naive_2,2,,,130.2,62.0,,FALSE,exit code 1
+SpeedTest/prg/lm-nn,2,,,129.1,62.0,,FALSE,exit code 1
+SpeedTest/prg/near/near_large,2,,,555.4,65.0,,FALSE,exit code 1
+shootout/knucleotide/knucleotide,2,,,151.5,61.0,,FALSE,exit code 1
+SpeedTest/prg/hmc/hmc2,2,,,134.7,64.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_functions/att2_5,2,,,264.0,63.0,,FALSE,exit code 1
+RealThing/flexclust,2,,,223.7,60.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_functions/att2_4,2,,,342.4,61.0,,FALSE,exit code 1
+shootout/fasta/fasta_3,2,,,132.1,63.0,,FALSE,exit code 1
+mathkernel/DoubleNAVecAdd-T2,2,1003.9010000000001,128.0,584.5,61.0,,FALSE,
+mathkernel/DoubleNAVecAdd-T1,2,,,430.8,63.0,,FALSE,exit code 1
+shootout/fasta/fasta_naive,2,,,133.4,64.0,,FALSE,exit code 1
+RealThing/volcano,2,,,127.5,61.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_alt,2,2733.9885,34.0,2216.3,62.0,,FALSE,
+SpeedTest/prg/gcd,2,,,130.5,63.0,,FALSE,exit code 1
+riposte/histogram,2,1403.6664999999998,0.0,1268.8,62.0,,FALSE,
+shootout/binarytrees/binarytrees_naive,2,,,131.1,63.0,,FALSE,exit code 1
+mathkernel/IntNAVecAdd-T2,2,962.348,28.5,393.7,63.0,,FALSE,
+shootout/knucleotide/knucleotide_brute_3,2,,,185.4,63.0,,FALSE,exit code 1
+riposte/lr,2,,,194.3,58.0,,FALSE,exit code 1
+SpeedTest/prg/sieve/sieve1,2,,,165.6,66.0,,FALSE,exit code 1
+SpeedTest/prg/kernel-PCA,2,,,134.2,61.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_calculation/att1_5,2,,,296.7,61.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_functions/att2_3,2,2688.1180000000004,0.0,272.3,64.0,,FALSE,
+riposte/pca-blocked,2,,,287.2,61.0,,FALSE,exit code 1
+shootout/fastaredux/fastaredux_naive,2,,,133.7,61.0,,FALSE,exit code 1
+misc/2DRandomWalk/rw2d3,2,,,485.8,60.0,,FALSE,exit code 1
+RealThing/flexclust_no_s4,2,,,218.0,61.0,,FALSE,exit code 1
+R-benchmark-25/Programmation/att3_1,2,0.047,0.0,284.7,60.0,,FALSE,
+SpeedTest/prg/text/text_replace,2,,,151.9,62.0,,FALSE,exit code 1
+SpeedTest/prg/sieve/sieve2,2,,,187.0,61.0,,FALSE,exit code 1
+riposte/smv_builtin,2,,,812.0,61.0,,FALSE,exit code 1
+shootout/fasta/fasta_naive_2,2,,,130.2,63.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_alt_3,2,,,133.9,61.0,,FALSE,exit code 1
+SpeedTest/prg/data,2,,,184.0,63.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_calculation/att1_4,2,1232.6765,4.0,340.2,59.0,,FALSE,
+mathkernel/MMM-T3,2,2555.292,0.0,186.8,61.0,,FALSE,
+shootout/mandelbrot/mandelbrot_ascii,2,1456.8925,99.5,420.7,62.0,,FALSE,
+riposte/sample_builtin,2,,,430.9,59.0,,FALSE,exit code 1
+areWeFast/bounce_nonames,2,,,141.7,61.0,,FALSE,exit code 1
+shootout/regexdna/regexdna,2,,,212.0,61.0,,FALSE,exit code 1
+R-benchmark-25/Programmation/att3_3,2,,,274.1,61.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_math,2,2983.35,23.0,235.9,65.0,,FALSE,
+SpeedTest/prg/mlp,2,,,181.9,62.0,,FALSE,exit code 1
+shootout/reversecomplement/reversecomplement,2,,,136.0,63.0,,FALSE,exit code 1
+RealThing/convolution_v,2,,,308.6,63.0,,FALSE,exit code 1
+SpeedTest/prg/cholesky,2,,,451.9,62.0,,FALSE,exit code 1
+shootout/mandelbrot/mandelbrot_noout_naive,2,,,1799.6,63.0,,FALSE,exit code 1
+shootout/binarytrees/binarytrees,2,,,131.1,62.0,,FALSE,exit code 1
+mathkernel/IntVecAdd-T1,2,,,354.5,63.0,,FALSE,exit code 1
+shootout/fannkuch/fannkuchredux_naive,2,,,133.0,62.0,,FALSE,exit code 1
+SpeedTest/prg/em,2,,,128.4,63.0,,FALSE,exit code 1
+shootout/fasta/fasta,2,,,135.0,60.0,,FALSE,exit code 1
+riposte/example,2,,,1345.8,60.0,,FALSE,exit code 1
+R-benchmark-25/Programmation/att3_5,2,,,180.4,60.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_calculation/att1_2,2,512.588,28.0,700.6,62.0,,FALSE,
+riposte/pca,2,,,212.1,61.0,,FALSE,exit code 1
+SpeedTest/prg/heat,2,,,160.8,64.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_alt_2,2,1529.863,250.5,287.0,64.0,,FALSE,
+misc/2DRandomWalk/rw2d1,2,,,134.7,62.0,,FALSE,exit code 1
+riposte/cleaning,2,,,1041.4,61.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_naive,2,,,128.5,64.0,,FALSE,exit code 1
+shootout/mandelbrot/mandelbrot_noout,2,4343.544,167.5,594.3,63.0,,FALSE,
+R-benchmark-25/Matrix_functions/att2_1,2,837.397,4.0,252.9,61.0,,FALSE,
+R-benchmark-25/Programmation/att3_2,2,545.693,36.5,435.4,61.0,,FALSE,
+SpeedTest/prg/Qlearn,2,,,131.1,62.0,,FALSE,exit code 1
+riposte/raysphere,2,,,1308.0,60.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_functions/att2_2,2,1200.476,0.0,144.5,63.0,,FALSE,
+SpeedTest/prg/matexp/matexp_small,2,,,147.2,63.0,,FALSE,exit code 1
+shootout/nbody/nbody,2,,,129.0,62.0,,FALSE,exit code 1
+shootout/reversecomplement/reversecomplement_naive,2,,,128.6,61.0,,FALSE,exit code 1
+riposte/kmeans,2,,,270.4,61.0,,FALSE,exit code 1
+shootout/pidigits/pidigits,2,,,133.0,62.0,,FALSE,exit code 1
+shootout/knucleotide/knucleotide_brute_2,2,,,143.1,62.0,,FALSE,exit code 1
+SpeedTest/prg/matmult/matmult_triplp,2,,,138.8,62.0,,FALSE,exit code 1
+mathkernel/DoubleVecAdd-T1,2,,,430.8,63.0,,FALSE,exit code 1
+riposte/mandelbrot,2,6357.832,711.5,654.8,63.0,,FALSE,
+SpeedTest/prg/primes,2,,,127.0,63.0,,FALSE,exit code 1
+misc/2DRandomWalk/rw2d2,2,537.0125,34.5,449.7,62.0,,FALSE,
+shootout/reversecomplement/reversecomplement_2,2,,,138.2,61.0,,FALSE,exit code 1
+RealThing/convolution,2,,,127.0,64.0,,FALSE,exit code 1
+riposte/black_scholes,2,1024.2024999999999,123.0,183.6,63.0,,FALSE,
+shootout/nbody/nbody_naive,2,,,127.2,62.0,,FALSE,exit code 1
+SpeedTest/prg/cv-basisfun,2,,,147.6,63.0,,FALSE,exit code 1
+shootout/fannkuch/fannkuchredux,2,,,130.2,63.0,,FALSE,exit code 1
+riposte/lr_test,2,,,313.1,59.0,,FALSE,exit code 1
+riposte/sample,2,,,1420.9,62.0,,FALSE,exit code 1
+shootout/binarytrees/binarytrees_2,2,,,130.6,62.0,,FALSE,exit code 1
+SpeedTest/prg/gp,2,,,211.5,62.0,,FALSE,exit code 1
+mathkernel/DoubleVecAdd-T2,2,989.114,122.0,584.5,62.0,,FALSE,
+mathkernel/MMM-T2,2,,,174.0,61.0,,FALSE,exit code 1
+riposte/smv,2,,,1091.4,63.0,,FALSE,exit code 1
+SpeedTest/prg/matexp/matexp_medium,2,,,176.3,68.0,,FALSE,exit code 1
+areWeFast/bounce,2,,,134.7,60.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_alt_4,2,,,139.7,61.0,,FALSE,exit code 1
+RealThing/convolution_slow,2,,,127.1,63.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm,2,,,128.5,64.0,,FALSE,exit code 1
+shootout/nbody/nbody_2,3,,,129.0,63.0,,FALSE,exit code 1
+mathkernel/IntVecAdd-T2,3,942.0035,28.0,393.7,58.0,,FALSE,
+mathkernel/IntNAVecAdd-T1,3,,,299.9,61.0,,FALSE,exit code 1
+areWeFast/mandelbrot,3,5766.0795,331.0,277.4,63.0,,FALSE,
+R-benchmark-25/Matrix_calculation/att1_3,3,11509.5655,0.0,307.8,59.0,,FALSE,
+SpeedTest/prg/matexp/matexp_large,3,,,182.0,65.0,,FALSE,exit code 1
+SpeedTest/prg/near/near_small,3,,,181.4,62.0,,FALSE,exit code 1
+SpeedTest/prg/hmc/hmc1,3,,,129.6,60.0,,FALSE,exit code 1
+shootout/mandelbrot/mandelbrot_naive_ascii,3,8398.3325,120.0,137.6,63.0,,FALSE,
+shootout/fasta/fasta_2,3,,,132.7,62.0,,FALSE,exit code 1
+SpeedTest/prg/matmult/matmult_sumprd,3,,,183.0,62.0,,FALSE,exit code 1
+shootout/fastaredux/fastaredux,3,,,135.1,61.0,,FALSE,exit code 1
+areWeFast/storage,3,,,237.6,62.0,,FALSE,exit code 1
+shootout/knucleotide/knucleotide_brute,3,,,137.5,60.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_calculation/att1_1,3,748.4745,34.5,462.2,59.0,,FALSE,
+R-benchmark-25/Programmation/att3_4,3,,,153.8,61.0,,FALSE,exit code 1
+riposte/filter1d,3,,,621.6,56.0,,FALSE,exit code 1
+areWeFast/bounce_nonames_simple,3,,,141.5,62.0,,FALSE,exit code 1
+shootout/nbody/nbody_3,3,,,129.0,64.0,,FALSE,exit code 1
+SpeedTest/prg/text/text_look,3,6867.226000000001,466.0,225.7,63.0,,FALSE,
+shootout/nbody/nbody_naive_2,3,,,130.2,62.0,,FALSE,exit code 1
+SpeedTest/prg/lm-nn,3,,,129.1,62.0,,FALSE,exit code 1
+SpeedTest/prg/near/near_large,3,,,556.8,65.0,,FALSE,exit code 1
+shootout/knucleotide/knucleotide,3,,,151.5,58.0,,FALSE,exit code 1
+SpeedTest/prg/hmc/hmc2,3,,,134.7,61.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_functions/att2_5,3,,,266.0,64.0,,FALSE,exit code 1
+RealThing/flexclust,3,,,223.7,59.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_functions/att2_4,3,,,342.4,62.0,,FALSE,exit code 1
+shootout/fasta/fasta_3,3,,,132.1,63.0,,FALSE,exit code 1
+mathkernel/DoubleNAVecAdd-T2,3,1002.636,128.5,584.5,62.0,,FALSE,
+mathkernel/DoubleNAVecAdd-T1,3,,,430.8,63.0,,FALSE,exit code 1
+shootout/fasta/fasta_naive,3,,,133.4,61.0,,FALSE,exit code 1
+RealThing/volcano,3,,,127.5,62.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_alt,3,2734.3305,33.5,2216.3,62.0,,FALSE,
+SpeedTest/prg/gcd,3,,,130.5,63.0,,FALSE,exit code 1
+riposte/histogram,3,1403.6635,0.0,1268.8,61.0,,FALSE,
+shootout/binarytrees/binarytrees_naive,3,,,131.1,61.0,,FALSE,exit code 1
+mathkernel/IntNAVecAdd-T2,3,962.146,27.5,393.7,61.0,,FALSE,
+shootout/knucleotide/knucleotide_brute_3,3,,,185.4,65.0,,FALSE,exit code 1
+riposte/lr,3,,,194.3,63.0,,FALSE,exit code 1
+SpeedTest/prg/sieve/sieve1,3,,,165.6,65.0,,FALSE,exit code 1
+SpeedTest/prg/kernel-PCA,3,,,134.2,62.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_calculation/att1_5,3,,,296.7,61.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_functions/att2_3,3,2687.8055,0.0,272.3,64.0,,FALSE,
+riposte/pca-blocked,3,,,287.2,62.0,,FALSE,exit code 1
+shootout/fastaredux/fastaredux_naive,3,,,133.7,64.0,,FALSE,exit code 1
+misc/2DRandomWalk/rw2d3,3,,,485.8,60.0,,FALSE,exit code 1
+RealThing/flexclust_no_s4,3,,,218.0,60.0,,FALSE,exit code 1
+R-benchmark-25/Programmation/att3_1,3,0.047,0.0,284.7,63.0,,FALSE,
+SpeedTest/prg/text/text_replace,3,,,151.9,63.0,,FALSE,exit code 1
+SpeedTest/prg/sieve/sieve2,3,,,187.4,63.0,,FALSE,exit code 1
+riposte/smv_builtin,3,,,812.0,59.0,,FALSE,exit code 1
+shootout/fasta/fasta_naive_2,3,,,130.2,63.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_alt_3,3,,,133.9,61.0,,FALSE,exit code 1
+SpeedTest/prg/data,3,,,184.0,62.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_calculation/att1_4,3,1232.1480000000001,3.0,340.2,59.0,,FALSE,
+mathkernel/MMM-T3,3,2556.571,0.0,186.8,60.0,,FALSE,
+shootout/mandelbrot/mandelbrot_ascii,3,1455.26,97.5,420.7,63.0,,FALSE,
+riposte/sample_builtin,3,,,430.9,59.0,,FALSE,exit code 1
+areWeFast/bounce_nonames,3,,,141.7,60.0,,FALSE,exit code 1
+shootout/regexdna/regexdna,3,,,212.0,61.0,,FALSE,exit code 1
+R-benchmark-25/Programmation/att3_3,3,,,274.1,62.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_math,3,2982.73,24.0,235.9,62.0,,FALSE,
+SpeedTest/prg/mlp,3,,,181.9,59.0,,FALSE,exit code 1
+shootout/reversecomplement/reversecomplement,3,,,136.0,62.0,,FALSE,exit code 1
+RealThing/convolution_v,3,,,308.6,58.0,,FALSE,exit code 1
+SpeedTest/prg/cholesky,3,,,456.2,61.0,,FALSE,exit code 1
+shootout/mandelbrot/mandelbrot_noout_naive,3,,,1799.6,61.0,,FALSE,exit code 1
+shootout/binarytrees/binarytrees,3,,,131.1,62.0,,FALSE,exit code 1
+mathkernel/IntVecAdd-T1,3,,,354.5,63.0,,FALSE,exit code 1
+shootout/fannkuch/fannkuchredux_naive,3,,,133.0,62.0,,FALSE,exit code 1
+SpeedTest/prg/em,3,,,128.4,61.0,,FALSE,exit code 1
+shootout/fasta/fasta,3,,,135.0,64.0,,FALSE,exit code 1
+riposte/example,3,,,1345.8,61.0,,FALSE,exit code 1
+R-benchmark-25/Programmation/att3_5,3,,,180.4,63.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_calculation/att1_2,3,512.8040000000001,27.5,700.6,63.0,,FALSE,
+riposte/pca,3,,,212.1,60.0,,FALSE,exit code 1
+SpeedTest/prg/heat,3,,,160.8,64.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_alt_2,3,1530.7175,255.0,287.0,61.0,,FALSE,
+misc/2DRandomWalk/rw2d1,3,,,134.7,61.0,,FALSE,exit code 1
+riposte/cleaning,3,,,1041.4,60.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_naive,3,,,128.5,65.0,,FALSE,exit code 1
+shootout/mandelbrot/mandelbrot_noout,3,4184.094499999999,163.0,605.7,62.0,,FALSE,
+R-benchmark-25/Matrix_functions/att2_1,3,823.1455,4.5,252.9,61.0,,FALSE,
+R-benchmark-25/Programmation/att3_2,3,544.874,35.5,435.4,62.0,,FALSE,
+SpeedTest/prg/Qlearn,3,,,131.1,62.0,,FALSE,exit code 1
+riposte/raysphere,3,,,1308.0,61.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_functions/att2_2,3,1198.1275,0.0,144.5,62.0,,FALSE,
+SpeedTest/prg/matexp/matexp_small,3,,,147.2,61.0,,FALSE,exit code 1
+shootout/nbody/nbody,3,,,129.0,61.0,,FALSE,exit code 1
+shootout/reversecomplement/reversecomplement_naive,3,,,128.6,63.0,,FALSE,exit code 1
+riposte/kmeans,3,,,270.4,62.0,,FALSE,exit code 1
+shootout/pidigits/pidigits,3,,,133.0,63.0,,FALSE,exit code 1
+shootout/knucleotide/knucleotide_brute_2,3,,,143.1,64.0,,FALSE,exit code 1
+SpeedTest/prg/matmult/matmult_triplp,3,,,138.8,62.0,,FALSE,exit code 1
+mathkernel/DoubleVecAdd-T1,3,,,430.8,63.0,,FALSE,exit code 1
+riposte/mandelbrot,3,5245.0265,588.0,632.6,61.0,,FALSE,
+SpeedTest/prg/primes,3,,,127.0,62.0,,FALSE,exit code 1
+misc/2DRandomWalk/rw2d2,3,536.6025,35.0,449.7,62.0,,FALSE,
+shootout/reversecomplement/reversecomplement_2,3,,,138.2,64.0,,FALSE,exit code 1
+RealThing/convolution,3,,,127.0,63.0,,FALSE,exit code 1
+riposte/black_scholes,3,1022.1345,121.0,183.6,62.0,,FALSE,
+shootout/nbody/nbody_naive,3,,,127.2,64.0,,FALSE,exit code 1
+SpeedTest/prg/cv-basisfun,3,,,147.6,63.0,,FALSE,exit code 1
+shootout/fannkuch/fannkuchredux,3,,,130.2,62.0,,FALSE,exit code 1
+riposte/lr_test,3,,,313.1,60.0,,FALSE,exit code 1
+riposte/sample,3,,,1420.9,60.0,,FALSE,exit code 1
+shootout/binarytrees/binarytrees_2,3,,,130.6,61.0,,FALSE,exit code 1
+SpeedTest/prg/gp,3,,,211.5,63.0,,FALSE,exit code 1
+mathkernel/DoubleVecAdd-T2,3,986.183,121.0,584.5,59.0,,FALSE,
+mathkernel/MMM-T2,3,,,174.0,60.0,,FALSE,exit code 1
+riposte/smv,3,,,1091.4,62.0,,FALSE,exit code 1
+SpeedTest/prg/matexp/matexp_medium,3,,,176.3,67.0,,FALSE,exit code 1
+areWeFast/bounce,3,,,134.7,63.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_alt_4,3,,,139.7,60.0,,FALSE,exit code 1
+RealThing/convolution_slow,3,,,127.1,63.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm,3,,,128.5,64.0,,FALSE,exit code 1
+shootout/nbody/nbody_2,4,,,129.0,62.0,,FALSE,exit code 1
+mathkernel/IntVecAdd-T2,4,941.7895,29.0,393.7,62.0,,FALSE,
+mathkernel/IntNAVecAdd-T1,4,,,299.9,61.0,,FALSE,exit code 1
+areWeFast/mandelbrot,4,5805.413500000001,336.0,277.4,61.0,,FALSE,
+R-benchmark-25/Matrix_calculation/att1_3,4,11510.3485,0.0,307.8,61.0,,FALSE,
+SpeedTest/prg/matexp/matexp_large,4,,,182.0,66.0,,FALSE,exit code 1
+SpeedTest/prg/near/near_small,4,,,181.4,62.0,,FALSE,exit code 1
+SpeedTest/prg/hmc/hmc1,4,,,129.6,61.0,,FALSE,exit code 1
+shootout/mandelbrot/mandelbrot_naive_ascii,4,8335.454,117.5,137.6,63.0,,FALSE,
+shootout/fasta/fasta_2,4,,,132.7,62.0,,FALSE,exit code 1
+SpeedTest/prg/matmult/matmult_sumprd,4,,,183.0,60.0,,FALSE,exit code 1
+shootout/fastaredux/fastaredux,4,,,135.1,62.0,,FALSE,exit code 1
+areWeFast/storage,4,,,237.7,60.0,,FALSE,exit code 1
+shootout/knucleotide/knucleotide_brute,4,,,137.5,62.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_calculation/att1_1,4,751.183,34.5,462.2,59.0,,FALSE,
+R-benchmark-25/Programmation/att3_4,4,,,151.5,62.0,,FALSE,exit code 1
+riposte/filter1d,4,,,621.6,62.0,,FALSE,exit code 1
+areWeFast/bounce_nonames_simple,4,,,141.5,61.0,,FALSE,exit code 1
+shootout/nbody/nbody_3,4,,,129.0,59.0,,FALSE,exit code 1
+SpeedTest/prg/text/text_look,4,6872.8115,468.0,225.3,63.0,,FALSE,
+shootout/nbody/nbody_naive_2,4,,,130.2,62.0,,FALSE,exit code 1
+SpeedTest/prg/lm-nn,4,,,129.1,62.0,,FALSE,exit code 1
+SpeedTest/prg/near/near_large,4,,,542.0,64.0,,FALSE,exit code 1
+shootout/knucleotide/knucleotide,4,,,151.5,62.0,,FALSE,exit code 1
+SpeedTest/prg/hmc/hmc2,4,,,134.7,63.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_functions/att2_5,4,,,264.0,63.0,,FALSE,exit code 1
+RealThing/flexclust,4,,,224.7,58.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_functions/att2_4,4,,,342.4,63.0,,FALSE,exit code 1
+shootout/fasta/fasta_3,4,,,132.1,61.0,,FALSE,exit code 1
+mathkernel/DoubleNAVecAdd-T2,4,1005.0335,130.5,584.5,60.0,,FALSE,
+mathkernel/DoubleNAVecAdd-T1,4,,,430.8,63.0,,FALSE,exit code 1
+shootout/fasta/fasta_naive,4,,,133.4,60.0,,FALSE,exit code 1
+RealThing/volcano,4,,,127.5,63.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_alt,4,2733.818,34.0,2216.3,62.0,,FALSE,
+SpeedTest/prg/gcd,4,,,130.5,63.0,,FALSE,exit code 1
+riposte/histogram,4,1404.013,0.0,1268.8,63.0,,FALSE,
+shootout/binarytrees/binarytrees_naive,4,,,131.1,62.0,,FALSE,exit code 1
+mathkernel/IntNAVecAdd-T2,4,963.263,30.0,393.7,62.0,,FALSE,
+shootout/knucleotide/knucleotide_brute_3,4,,,185.4,62.0,,FALSE,exit code 1
+riposte/lr,4,,,194.3,58.0,,FALSE,exit code 1
+SpeedTest/prg/sieve/sieve1,4,,,165.6,63.0,,FALSE,exit code 1
+SpeedTest/prg/kernel-PCA,4,,,134.2,60.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_calculation/att1_5,4,,,296.7,60.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_functions/att2_3,4,2688.286,0.0,272.3,63.0,,FALSE,
+riposte/pca-blocked,4,,,287.2,62.0,,FALSE,exit code 1
+shootout/fastaredux/fastaredux_naive,4,,,133.7,62.0,,FALSE,exit code 1
+misc/2DRandomWalk/rw2d3,4,,,485.8,59.0,,FALSE,exit code 1
+RealThing/flexclust_no_s4,4,,,218.0,61.0,,FALSE,exit code 1
+R-benchmark-25/Programmation/att3_1,4,0.0475,0.0,284.7,57.0,,FALSE,
+SpeedTest/prg/text/text_replace,4,,,151.9,59.0,,FALSE,exit code 1
+SpeedTest/prg/sieve/sieve2,4,,,187.2,61.0,,FALSE,exit code 1
+riposte/smv_builtin,4,,,812.0,61.0,,FALSE,exit code 1
+shootout/fasta/fasta_naive_2,4,,,130.2,61.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_alt_3,4,,,133.9,61.0,,FALSE,exit code 1
+SpeedTest/prg/data,4,,,184.0,62.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_calculation/att1_4,4,1231.596,4.0,340.2,60.0,,FALSE,
+mathkernel/MMM-T3,4,2551.6639999999998,0.0,186.8,60.0,,FALSE,
+shootout/mandelbrot/mandelbrot_ascii,4,1357.955,97.5,425.4,63.0,,FALSE,
+riposte/sample_builtin,4,,,430.9,57.0,,FALSE,exit code 1
+areWeFast/bounce_nonames,4,,,141.7,61.0,,FALSE,exit code 1
+shootout/regexdna/regexdna,4,,,212.0,61.0,,FALSE,exit code 1
+R-benchmark-25/Programmation/att3_3,4,,,274.1,62.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_math,4,2983.3905,23.0,235.9,63.0,,FALSE,
+SpeedTest/prg/mlp,4,,,181.9,61.0,,FALSE,exit code 1
+shootout/reversecomplement/reversecomplement,4,,,136.0,62.0,,FALSE,exit code 1
+RealThing/convolution_v,4,,,308.6,61.0,,FALSE,exit code 1
+SpeedTest/prg/cholesky,4,,,452.3,60.0,,FALSE,exit code 1
+shootout/mandelbrot/mandelbrot_noout_naive,4,,,1799.6,63.0,,FALSE,exit code 1
+shootout/binarytrees/binarytrees,4,,,131.1,61.0,,FALSE,exit code 1
+mathkernel/IntVecAdd-T1,4,,,354.5,62.0,,FALSE,exit code 1
+shootout/fannkuch/fannkuchredux_naive,4,,,133.0,61.0,,FALSE,exit code 1
+SpeedTest/prg/em,4,,,128.4,63.0,,FALSE,exit code 1
+shootout/fasta/fasta,4,,,135.0,61.0,,FALSE,exit code 1
+riposte/example,4,,,1345.8,59.0,,FALSE,exit code 1
+R-benchmark-25/Programmation/att3_5,4,,,180.4,60.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_calculation/att1_2,4,513.4010000000001,27.5,700.6,63.0,,FALSE,
+riposte/pca,4,,,212.1,61.0,,FALSE,exit code 1
+SpeedTest/prg/heat,4,,,160.8,62.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_alt_2,4,1530.067,246.5,287.0,61.0,,FALSE,
+misc/2DRandomWalk/rw2d1,4,,,134.7,61.0,,FALSE,exit code 1
+riposte/cleaning,4,,,1041.4,61.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_naive,4,,,128.5,63.0,,FALSE,exit code 1
+shootout/mandelbrot/mandelbrot_noout,4,4333.0,163.0,594.3,61.0,,FALSE,
+R-benchmark-25/Matrix_functions/att2_1,4,838.005,5.0,252.9,56.0,,FALSE,
+R-benchmark-25/Programmation/att3_2,4,546.0255,36.0,435.4,61.0,,FALSE,
+SpeedTest/prg/Qlearn,4,,,131.1,64.0,,FALSE,exit code 1
+riposte/raysphere,4,,,1308.0,61.0,,FALSE,exit code 1
+R-benchmark-25/Matrix_functions/att2_2,4,1200.2510000000002,0.0,144.5,62.0,,FALSE,
+SpeedTest/prg/matexp/matexp_small,4,,,147.2,63.0,,FALSE,exit code 1
+shootout/nbody/nbody,4,,,129.0,64.0,,FALSE,exit code 1
+shootout/reversecomplement/reversecomplement_naive,4,,,128.6,61.0,,FALSE,exit code 1
+riposte/kmeans,4,,,270.4,61.0,,FALSE,exit code 1
+shootout/pidigits/pidigits,4,,,133.0,63.0,,FALSE,exit code 1
+shootout/knucleotide/knucleotide_brute_2,4,,,143.1,62.0,,FALSE,exit code 1
+SpeedTest/prg/matmult/matmult_triplp,4,,,138.8,63.0,,FALSE,exit code 1
+mathkernel/DoubleVecAdd-T1,4,,,430.8,63.0,,FALSE,exit code 1
+riposte/mandelbrot,4,5255.082,580.0,656.5,63.0,,FALSE,
+SpeedTest/prg/primes,4,,,127.0,63.0,,FALSE,exit code 1
+misc/2DRandomWalk/rw2d2,4,536.121,34.0,449.7,63.0,,FALSE,
+shootout/reversecomplement/reversecomplement_2,4,,,138.2,60.0,,FALSE,exit code 1
+RealThing/convolution,4,,,127.0,63.0,,FALSE,exit code 1
+riposte/black_scholes,4,1021.6479999999999,124.0,183.6,62.0,,FALSE,
+shootout/nbody/nbody_naive,4,,,127.2,63.0,,FALSE,exit code 1
+SpeedTest/prg/cv-basisfun,4,,,147.6,61.0,,FALSE,exit code 1
+shootout/fannkuch/fannkuchredux,4,,,130.2,61.0,,FALSE,exit code 1
+riposte/lr_test,4,,,313.1,58.0,,FALSE,exit code 1
+riposte/sample,4,,,1420.9,61.0,,FALSE,exit code 1
+shootout/binarytrees/binarytrees_2,4,,,130.6,64.0,,FALSE,exit code 1
+SpeedTest/prg/gp,4,,,211.5,64.0,,FALSE,exit code 1
+mathkernel/DoubleVecAdd-T2,4,988.5840000000001,123.0,584.5,58.0,,FALSE,
+mathkernel/MMM-T2,4,,,174.0,61.0,,FALSE,exit code 1
+riposte/smv,4,,,1091.4,62.0,,FALSE,exit code 1
+SpeedTest/prg/matexp/matexp_medium,4,,,176.3,66.0,,FALSE,exit code 1
+areWeFast/bounce,4,,,134.7,62.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm_alt_4,4,,,139.7,63.0,,FALSE,exit code 1
+RealThing/convolution_slow,4,,,127.1,63.0,,FALSE,exit code 1
+shootout/spectralnorm/spectralnorm,4,,,128.5,64.0,,FALSE,exit code 1
