@@ -1,0 +1,115 @@
+{
+ "schema_version": 1,
+ "run_id": "20261210T163812Z-e20225",
+ "methodology": "0.5",
+ "machine": "m1",
+ "impl": "gnur",
+ "version": "4.1.2",
+ "kind": "release",
+ "svn_rev": null,
+ "config": "default",
+ "build": {
+  "id": "59e162195df73839",
+  "source": "2036225e9f7207d4ce097e54972aecdaa8b40d7d9911cd26491fac5a0fab38af",
+  "flags": {
+   "package": "clusterGeneration_1.3.7.tar.gz",
+   "configure": "CRAN macOS (build/build-r-macos.sh)",
+   "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+   "MACOSX_DEPLOYMENT_TARGET": "11.0",
+   "MAIN_LDFLAGS": "-Wl,-headerpad_max_install_names",
+   "r_cv_have_curl722": "yes",
+   "r_cv_have_curl728": "yes"
+  },
+  "toolchain": "5984b6ee36811d238af2539a34eda363de4e82fba01122e3489c1aecf7e4c9bb",
+  "source_date": "2021-11-01"
+ },
+ "suite": {
+  "repo": "https://github.com/PRL-PRG/r-benchmarks",
+  "commit": "05dd77d9908a9a7db3193bc9ee9232b5a082390b",
+  "bench_commit": "139ab198a8b663aeef09531fa29f906053a86173",
+  "speedr_commit": "883264c96f9fcf888c88b4155aa31264092586b1",
+  "benchmarks": 117
+ },
+ "run_design": {
+  "runs": 4,
+  "iterations": 5,
+  "warmups": 1,
+  "cpuset": "",
+  "aslr": true,
+  "layouts": [
+   0,
+   1000,
+   2100,
+   3300
+  ]
+ },
+ "host": {
+  "node": "prl-prg-bench-m1",
+  "kernel": "Darwin 27.2.0",
+  "cmdline": "",
+  "os_release": "macOS 27.2.1 (26B131)",
+  "boot_id": "83E2B085-5B1A-4B66-9611-F1F90A9FCAD6",
+  "uptime_s": 1796276039.0,
+  "slurm_job": "193",
+  "fingerprint": {
+   "timestamp": "2026-12-10T17:38:55+01:00",
+   "hostname": "ip-10-200-14-207.ele.in.fit.cvut.cz",
+   "system": "Darwin",
+   "release": "27.2.0",
+   "machine": "arm64",
+   "python_version": "3.15.2",
+   "load_avg": [
+    1.50439453125,
+    1.89013671875,
+    2.08837890625
+   ],
+   "niceness": 0,
+   "logical_cpus": 8,
+   "cpu_model": "Apple M1",
+   "physical_cpus": 8,
+   "smt_enabled": false,
+   "swap_in_use": false,
+   "on_battery": false,
+   "low_power_mode": false
+  },
+  "probe": {
+   "node": "prl-prg-bench-m1",
+   "status": "ok",
+   "deviation": 0.0049,
+   "values": {
+    "stream_ms": 4.23,
+    "dram_ns": 98.831,
+    "alu_ns": 2.1031,
+    "l2_ns": 1.2499
+   },
+   "reference": {
+    "stream_ms": 4.23,
+    "dram_ns": 98.347,
+    "alu_ns": 2.103,
+    "l2_ns": 1.2499
+   }
+  }
+ },
+ "started": "2026-12-10T16:38:12Z",
+ "finished": "2026-12-10T17:31:20Z",
+ "passes": [
+  "timing"
+ ],
+ "sentinel": {
+  "version": "4.5.2",
+  "times_ms": {
+   "R-benchmark-25/Programmation/att3_1": 537.828,
+   "shootout/nbody/nbody": 433.323,
+   "areWeFast/bounce": 600.658,
+   "mathkernel/DoubleVecAdd-T1": 822.233
+  },
+  "reference_ms": {
+   "areWeFast/bounce": 606.0,
+   "shootout/nbody/nbody": 437.2,
+   "mathkernel/DoubleVecAdd-T1": 822.3,
+   "R-benchmark-25/Programmation/att3_1": 544.4
+  },
+  "deviation": -0.00747,
+  "status": "ok"
+ }
+}
