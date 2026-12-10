@@ -12,7 +12,7 @@ permissions:
 
 env:
   # the speedR whose dashboard renders these results
-  SPEEDR_REF: fir
+  SPEEDR_REF: macos
 
 concurrency:
   group: pages

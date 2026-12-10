@@ -14,7 +14,7 @@ permissions:
 
 env:
   # the speedR that wrote these results (layout, schema)
-  SPEEDR_REF: fir
+  SPEEDR_REF: macos
 
 jobs:
   check:
