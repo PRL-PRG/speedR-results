@@ -1,2 +1,3 @@
 machine,os,arch,cpu,kernel,toolchain,profiler,profiles,wake,first_version
 kabylake,linux,x86_64,"Intel Core i7-7700K at a fixed 4.2 GHz (turbo and SMT off), 32 GB",Linux 7.0.0-43-generic (Ubuntu 26.04.1 LTS),"GCC 16 (gcc:16), R's own BLAS; image sha256:fde06a097597…",perf,validated,wol,3.0.2
+m1,macos,aarch64,"Apple M1 (MacBook Air, 8 GB, fanless); one benchmark at a time, unpinned","macOS 27.2.1 (26B131), Darwin 27.2.0","CRAN's recipe: Apple clang, gfortran 14.2, R's own BLAS; toolchain 5984b6ee3681…",none,none,always-on,4.5.2

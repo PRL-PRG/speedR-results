@@ -1,0 +1,113 @@
+{
+ "schema_version": 1,
+ "run_id": "20261210T141500Z-daaf23",
+ "methodology": "0.5",
+ "machine": "m1",
+ "impl": "gnur",
+ "version": "4.5.2",
+ "kind": "release",
+ "svn_rev": null,
+ "config": "default",
+ "build": {
+  "id": "8753d17c864fe30a",
+  "source": "0d71ff7106ec69cd7c67e1e95ed1a3cee355880931f2eb78c530014a9e379f20",
+  "flags": {
+   "package": "clusterGeneration_1.3.8.tar.gz",
+   "configure": "CRAN macOS (build/build-r-macos.sh)",
+   "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+   "MACOSX_DEPLOYMENT_TARGET": "11.0",
+   "MAIN_LDFLAGS": "-Wl,-headerpad_max_install_names"
+  },
+  "toolchain": "5984b6ee36811d238af2539a34eda363de4e82fba01122e3489c1aecf7e4c9bb",
+  "source_date": "2025-10-31"
+ },
+ "suite": {
+  "repo": "https://github.com/PRL-PRG/r-benchmarks",
+  "commit": "05dd77d9908a9a7db3193bc9ee9232b5a082390b",
+  "bench_commit": "139ab198a8b663aeef09531fa29f906053a86173",
+  "speedr_commit": "e22a2fbcfdf970f1de6effefbd0b5a801fb3fb27",
+  "benchmarks": 117
+ },
+ "run_design": {
+  "runs": 4,
+  "iterations": 5,
+  "warmups": 1,
+  "cpuset": "",
+  "aslr": true,
+  "layouts": [
+   0,
+   1000,
+   2100,
+   3300
+  ]
+ },
+ "host": {
+  "node": "prl-prg-bench-m1",
+  "kernel": "Darwin 27.2.0",
+  "cmdline": "",
+  "os_release": "macOS 27.2.1 (26B131)",
+  "boot_id": "83E2B085-5B1A-4B66-9611-F1F90A9FCAD6",
+  "uptime_s": 1796267447.0,
+  "slurm_job": "191",
+  "fingerprint": {
+   "timestamp": "2026-12-10T15:15:43+01:00",
+   "hostname": "ip-10-200-14-207.ele.in.fit.cvut.cz",
+   "system": "Darwin",
+   "release": "27.2.0",
+   "machine": "arm64",
+   "python_version": "3.15.2",
+   "load_avg": [
+    1.7998046875,
+    1.81787109375,
+    2.10302734375
+   ],
+   "niceness": 0,
+   "logical_cpus": 8,
+   "cpu_model": "Apple M1",
+   "physical_cpus": 8,
+   "smt_enabled": false,
+   "swap_in_use": false,
+   "on_battery": false,
+   "low_power_mode": false
+  },
+  "probe": {
+   "node": "prl-prg-bench-m1",
+   "status": "ok",
+   "deviation": 0.0047,
+   "values": {
+    "stream_ms": 4.23,
+    "dram_ns": 98.809,
+    "alu_ns": 2.103,
+    "l2_ns": 1.2501
+   },
+   "reference": {
+    "stream_ms": 4.23,
+    "dram_ns": 98.347,
+    "alu_ns": 2.103,
+    "l2_ns": 1.2499
+   }
+  }
+ },
+ "started": "2026-12-10T14:15:00Z",
+ "finished": "2026-12-10T15:08:21Z",
+ "passes": [
+  "timing"
+ ],
+ "sentinel": {
+  "version": "4.5.2",
+  "times_ms": {
+   "R-benchmark-25/Programmation/att3_1": 544.669,
+   "shootout/nbody/nbody": 436.23,
+   "areWeFast/bounce": 604.9,
+   "mathkernel/DoubleVecAdd-T1": 822.263
+  },
+  "reference_ms": {
+   "areWeFast/bounce": 606.0,
+   "shootout/nbody/nbody": 437.2,
+   "mathkernel/DoubleVecAdd-T1": 822.3,
+   "R-benchmark-25/Programmation/att3_1": 544.4
+  },
+  "deviation": -0.0009,
+  "status": "ok"
+ }
+}
