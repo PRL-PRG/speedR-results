@@ -13,6 +13,7 @@ run,methodology,machine,impl,version,kind,config,date,svn_rev,suspect,sentinel_d
 20261124T133143Z-9024b3,0.5,kabylake,gnur,4.3.3,release,default,2024-02-29,,FALSE,-0.00101,117,117,prl-prg-bench4-ubuntu,2026-11-24T13:31:43Z,ok,ok,0,,,
 20261124T021453Z-f6de91,0.5,kabylake,gnur,4.5.2,release,default,2025-10-31,,FALSE,-0.00114,117,117,prl-prg-bench4-ubuntu,2026-11-24T02:14:53Z,ok,ok,0,,,
 20261215T122617Z-02442e,0.5,kabylake,gnur,4.6.2,release,default,2026-10-29,,FALSE,-0.0007,117,117,prl-prg-bench2-ubuntu,2026-12-15T12:26:17Z,ok,ok,0,,,
+20261215T170238Z-881ec7,0.5,kabylake-win,gnur,4.3.3,release,default,2024-02-29,,FALSE,-0.00401,117,117,prl-prg-bench4-win,2026-12-15T17:02:38Z,ok,uncalibrated,0,,,
 20261215T031836Z-de5390,0.5,kabylake-win,gnur,4.5.2,release,default,2025-10-31,,FALSE,0.00234,117,117,prl-prg-bench4-win,2026-12-15T03:18:37Z,ok,uncalibrated,0,,,
 20261215T124407Z-b69f0e,0.5,kabylake-win,gnur,4.6.2,release,default,2026-10-29,,FALSE,-0.0034,117,117,prl-prg-bench4-win,2026-12-15T12:44:07Z,ok,uncalibrated,0,,,
 20261210T163812Z-e20225,0.5,m1,gnur,4.1.2,release,default,2021-11-01,,FALSE,-0.00747,117,117,prl-prg-bench-m1,2026-12-10T16:38:12Z,ok,ok,0,,,

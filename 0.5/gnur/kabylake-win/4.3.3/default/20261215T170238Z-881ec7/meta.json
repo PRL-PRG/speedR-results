@@ -1,0 +1,91 @@
+{
+ "schema_version": 1,
+ "run_id": "20261215T170238Z-881ec7",
+ "methodology": "0.5",
+ "machine": "kabylake-win",
+ "impl": "gnur",
+ "version": "4.3.3",
+ "kind": "release",
+ "svn_rev": null,
+ "config": "default",
+ "build": {
+  "id": "285d986b2d3df729",
+  "source": "80851231393b85bf3877ee9e39b282e750ed864c5ec60cbd68e6e139f0520330",
+  "flags": {
+   "package": "clusterGeneration_1.3.8.tar.gz",
+   "configure": "CRAN Windows (build/build-r-windows.sh)",
+   "compiler": "gcc.exe (GCC) 14.3.0",
+   "CURL_LIBS": "$(shell pkg-config --libs libcurl)",
+   "append:src/library/grDevices/src/Makefile.win": "\"PKG_LIBS = -lRgraphapp $(shell pkg-config --libs libpng libjpeg libtiff-4 zlib)\\n\""
+  },
+  "toolchain": "bbd5ab1c86feed02d054dec6b4ed2cf765b1cfd7b9e04d36fd8c26f7ffae6557",
+  "source_date": "2024-02-29"
+ },
+ "suite": {
+  "repo": "https://github.com/PRL-PRG/r-benchmarks",
+  "commit": "07a59e2638b12d8f1701d708486f1dc4db496866",
+  "bench_commit": "f3edc3c9ff943693128262cb71e3bb555bf7c248",
+  "speedr_commit": "b353ef69e504bb210d8d0c6fcffff372e7bb2022",
+  "benchmarks": 117
+ },
+ "run_design": {
+  "runs": 4,
+  "iterations": 5,
+  "warmups": 1,
+  "cpuset": "3",
+  "aslr": true,
+  "layouts": [
+   0,
+   1000,
+   2100,
+   3300
+  ]
+ },
+ "host": {
+  "node": "prl-prg-bench4-win",
+  "kernel": "Windows NT 10.0.26100.0",
+  "cmdline": "",
+  "os_release": "Windows Server 2025 Standard 24H2 (build 26100.1742)",
+  "boot_id": "windows-boot-1797351904",
+  "uptime_s": 2254.0,
+  "slurm_job": "221",
+  "fingerprint": {
+   "timestamp": "2026-12-15T17:04:33+00:00",
+   "hostname": "PRLPRG-BENCH4-WIN",
+   "system": "Windows",
+   "release": "2025Server",
+   "machine": "AMD64",
+   "python_version": "3.15.2",
+   "logical_cpus": 4
+  },
+  "probe": {
+   "node": "prl-prg-bench4-win",
+   "status": "uncalibrated",
+   "deviation": 0,
+   "values": {},
+   "reference": {}
+  }
+ },
+ "started": "2026-12-15T17:02:38Z",
+ "finished": "2026-12-15T18:34:42Z",
+ "passes": [
+  "timing"
+ ],
+ "sentinel": {
+  "version": "4.5.2",
+  "times_ms": {
+   "R-benchmark-25/Programmation/att3_1": 3668.189,
+   "shootout/nbody/nbody": 808.514,
+   "areWeFast/bounce": 1052.561,
+   "mathkernel/DoubleVecAdd-T1": 1043.343
+  },
+  "reference_ms": {
+   "areWeFast/bounce": 1058.1,
+   "shootout/nbody/nbody": 818.4,
+   "mathkernel/DoubleVecAdd-T1": 1042.2,
+   "R-benchmark-25/Programmation/att3_1": 3667.3
+  },
+  "deviation": -0.00401,
+  "status": "ok"
+ }
+}
